@@ -78,6 +78,34 @@ body {
     font-size: 14px;
     font-weight: bold;
 }
+.nav-buttons {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    flex-shrink: 0;
+}
+
+.login-btn,
+.get-started {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    white-space: nowrap;
+    flex-shrink: 0;
+}
+
+.login-btn {
+    transition: color 0.3s ease;
+}
+
+.get-started {
+    transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+.get-started:hover {
+    background: #203B45;
+    color: #F5F3EA;
+}
 #menu-toggle {
     display: none;
 }
