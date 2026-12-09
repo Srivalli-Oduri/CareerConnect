@@ -1,0 +1,363 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CareerConnect  Login</title>
+    <link rel="stylesheet"href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+ }
+ body {
+    background: #F5F3EA;
+    color: #203B45;
+ }
+.navbar {
+    width: 100%;
+    padding: 18px 8%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: #176B67;
+    position: relative;
+  
+}
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    font-size: 22px;
+    font-weight: bold;
+    color: #F5F3EA;
+    white-space: nowrap;
+}
+.logo span {
+    background: #F5F3EA;
+    color: #176B67;
+    padding: 8px 12px;
+    border-radius: 10px;
+}
+.logo strong {
+    color: #F5F3EA;
+}
+.nav-links {
+    display: flex;
+    align-items: center;
+    gap: 30px;
+}
+.nav-links a {
+    text-decoration: none;
+    color: #F5F3EA;
+    font-size: 14px;
+    transition: 0.3s;
+ }
+.nav-links a:hover {
+    opacity: 0.7;
+ }
+.nav-buttons {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    
+ }
+.login-btn {
+    text-decoration: none;
+    color: #F5F3EA;
+    font-size: 14px;
+ }
+.get-started {
+    text-decoration: none;
+    background: #F5F3EA;
+    color: #176B67;
+    padding: 11px 20px;
+    border-radius: 7px;
+    font-size: 14px;
+    font-weight: bold;
+}
+#menu-toggle {
+    display: none;
+}
+.menu-icon {
+    display: none;
+    color: #F5F3EA;
+    font-size: 25px;
+    cursor: pointer;
+}
+.menu-icon .fa-xmark {
+    display: none;
+}
+.main-container {
+    min-height: 600px;
+    padding: 60px 8%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 60px;
+    background: #F5F3EA;
+ }
+.left-content {
+    flex: 1;
+    max-width: 570px;
+}
+.welcome {
+    color: #176B67;
+    font-size: 12px;
+    font-weight: bold;
+    letter-spacing: 2px;
+    margin-bottom: 20px;
+ }
+.left-content h1 {
+    font-size: 48px;
+    line-height: 1.2;
+    margin-bottom: 22px;
+    color: #203B45;
+}
+.left-content h1 span {
+    display: block;
+    color: #176B67;
+}
+.description {
+    color: #203B45;
+    font-size: 15px;
+    line-height: 1.8;
+    margin-bottom: 25px;
+ }
+.features {
+    list-style: none;
+}
+.features li {
+    margin-bottom: 22px;
+    color: #203B45;
+    font-size: 14px;
+}
+.features li span {
+    color: #176B67;
+    font-weight: bold;
+    margin-right: 15px;
+}
+.login-card {
+    width: 400px;
+    background: #F5F3EA;
+    padding: 32px;
+    border: 1px solid #176B67;
+    border-radius: 15px;
+    flex-shrink: 0;
+}
+.login-card h2 {
+    font-size: 25px;
+    margin-bottom: 8px;
+    color: #203B45;
+}
+.subtitle {
+    color: #203B45;
+    font-size: 13px;
+    margin-bottom: 25px;
+}
+.form-group {
+    margin-bottom: 20px;
+}
+.form-group label {
+    display: block;
+    font-size: 13px;
+    font-weight: bold;
+    margin-bottom: 8px;
+    color: #203B45;
+}
+.form-group input {
+    width: 100%;
+    padding: 13px;
+    border: 1px solid #176B67;
+    background: #F5F3EA;
+    border-radius: 7px;
+    outline: none;
+    font-size: 13px;
+    color: #203B45;
+}
+.form-group input:focus {
+    border: 2px solid #176B67;
+}
+.form-group input::placeholder {
+    color: #203B45;
+    opacity: 0.55;
+}
+.forgot-password {
+    text-align: right;
+    margin-top: -8px;
+    margin-bottom: 22px;
+}
+.forgot-password a {
+    color: #176B67;
+    font-size: 12px;
+    text-decoration: none;
+    font-weight: bold;
+}
+.login-submit {
+    width: 100%;
+    padding: 14px;
+    background: #176B67;
+    border: none;
+    color: #F5F3EA;
+    font-size: 14px;
+    font-weight: bold;
+    border-radius: 7px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+.login-submit:hover {
+    background: #203B45;
+}
+.signup-text {
+    text-align: center;
+    font-size: 13px;
+    color: #203B45;
+    margin-top: 22px;
+}
+.signup-text a {
+    color: #176B67;
+    text-decoration: none;
+    font-weight: bold;
+}
+.terms {
+    text-align: center;
+    font-size: 11px;
+    color: #203B45;
+    margin-top: 25px;
+}
+ @media (max-width: 768px) {
+    .navbar {
+        padding: 15px 5%;
+        flex-wrap: wrap;
+        justify-content: space-between;
+        gap: 0;
+    }
+    
+    .logo {
+        font-size: 19px;
+    }
+    .menu-icon {
+        display: block;
+        margin-left: auto;
+    }
+    .nav-links {
+        display: none;
+        width: 100%;
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 20px;
+        padding: 20px 0;
+    }
+    .nav-buttons {
+        display: none;
+        width: 100%;
+        justify-content: flex-start;
+        align-items: center;
+        gap: 20px;
+        padding: 10px 0 5px;
+    }
+    #menu-toggle:checked ~ .nav-links {
+        display: flex;
+    }
+
+    #menu-toggle:checked ~ .nav-buttons {
+        display: flex;
+    }
+
+    #menu-toggle:checked + .menu-icon .fa-bars {
+        display: none;
+    }
+    #menu-toggle:checked + .menu-icon .fa-xmark {
+        display: inline;
+    }
+    .main-container {
+        flex-direction: column;
+        padding: 40px 5%;
+        gap: 35px;
+    }
+    .left-content {
+        max-width: 100%;
+    }
+    .left-content h1 {
+        font-size: 34px;
+    }
+    .description {
+        font-size: 14px;
+    }
+    .login-card {
+        width: 100%;
+        max-width: 420px;
+        padding: 25px;
+    }
+
+}
+@media (max-width: 480px) {
+    .left-content h1 {
+        font-size: 30px;
+    }
+    .login-card {
+        padding: 20px;
+    }
+}       
+</style>
+</head>
+<body>
+    <header class="navbar">
+        <div class="logo"><span>C</span><div>Career<strong>Connect</strong></div></div>
+        <input type="checkbox" id="menu-toggle">
+        <label for="menu-toggle" class="menu-icon">
+            <i class="fa-solid fa-bars"></i>
+            <i class="fa-solid fa-xmark"></i>
+        </label>
+        <nav class="nav-links">
+            <a href="index.html">Home</a>
+            <a href="">Find Jobs</a>
+            <a href="">Dashboard</a>
+            <a href="l">Notifications</a>
+        </nav>
+        <div class="nav-buttons">
+            <a href="login.html" class="login-btn">Login</a>
+            <a href="register.html" class="get-started">Get Started</a>
+        </div>
+    </header>
+    <main class="main-container">
+        <section class="left-content">
+            <p class="welcome">WELCOME BACK</p>
+            <h1>Your next career move<span>starts here.</span></h1>
+            <p class="description">
+                Sign in to discover opportunities, track applications,
+                manage interviews, and keep your career journey
+                moving forward.
+            </p>
+            <ul class="features">
+                <li><span><i class="fa-solid fa-check"></i></span>Discover jobs matched to your skills</li>
+                <li><span><i class="fa-solid fa-check"></i></span>Track every application in one place</li>
+                <li><span><i class="fa-solid fa-check"></i></span>Stay updated on interviews and applications</li>
+            </ul>
+        </section>
+        <section class="login-card">
+            <h2>Sign In</h2>
+            <p class="subtitle">Welcome back to CareerConnect</p>
+            <form action="#" method="post">
+                <div class="form-group">
+                    <label for="email">Email Address</label>
+                    <input type="email" id="email"name="email"placeholder="Enter your email address"required>
+                </div>
+                <div class="form-group">
+                    <label for="password">Password</label>
+                    <input type="password"id="password"name="password" placeholder="Enter your password"required>
+                </div>
+                <div class="forgot-password"><a href="#">Forgot password?</a></div>
+                <button type="submit" class="login-submit">Sign In</button>
+            </form>
+            <p class="signup-text">New to CareerConnect?
+                <a href="register.html">Create an account</a>
+            </p>
+            <p class="terms">Find opportunities and move your career forward.</p>
+        </section>
+    </main>
+</body>
+</html>
