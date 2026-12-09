@@ -373,11 +373,6 @@ body {
     font-weight: bold;
 }
 
-/* HEART ICON */
-
-
-
-/* HEART ICON */
 .save-icon {
     width: 36px;
     height: 36px;
@@ -392,11 +387,15 @@ body {
 }
 
 .save-icon i {
-    font-size: 22px;
-    color: inherit;
+    color: #176B67;
+    transition: 0.3s;
 }
 
-/* HEART HOVER */
+.save-icon:hover i {
+    font-weight: 900;
+}
+
+
 .save-icon:hover {
     background: #E5EDE7;
     color: #203B45;
